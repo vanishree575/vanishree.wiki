@@ -1,0 +1,19 @@
+## NEED STATEMENT:
+MINI WINDMILL POWER GENERATION 
+
+## 1.1 Question and answer 
+
+
+
+|    | QUESTIONS   |   ANSWERS  |   OBJECTIVES  |   FUNCTIONS   |  CONSTRAINT   |
+|----|-------------|------------|---------------|---------------|---------------|
+| 01 |WHAT SHOULD BE THE BUDGET?| 3000  |       |               |      YES      |
+| 02 |WHAT SHOULD BE THE SIZE?  |  2*2*2|       |               |      YES      |
+| 03 |DO YOU WANT ANY ALERTING SYSTEM?|ALERING WITH THE BUZZER,ONCE CHARGE IS COMPLETELY|    |  YES  |   |
+| 04 |SHAPE OF THE BLADES?|ROUND AND CURVE|  YES |   |   |
+| 05 |WEIGHT OF THE MACHINE|  1Kg|    |    |   YES  |
+| 06 |WHAT IS THE BODY DESIGN OF THE MACHINE|SLIM |  YES  |    |   |
+| 07 |WHAT ARE THE MATERIALS REQUIRED FOR THE MACHINE|COLOUE SHEET,THERMOCOL,PLASTIC PIPE|  YES  |    |   |
+| 08 |ELECRTICAL MATERIAL|MOTOR,GENERATOR,BATTERY,WIRE|  YES |   |   |
+| 09 |DO YOU WANT THE SPEED CONTROLLER|GEAR BOX|    |  YES  |   |
+| 10 |PRODUCTION OF CURRENT IN|AC AND DC|   |  YES   |     |
